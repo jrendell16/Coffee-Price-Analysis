@@ -1,12 +1,13 @@
-# Coffee Price Analysis: Commodity vs Consumer Markets
+# Coffee Price Analysis: Commodity vs Retail Market Trends
 
-**Author:** [Your Name]  
-**Course:** MSBA Unstructured Data Analytics  
+**Author:** James Rendell  
+**Course:** Unstructured Data Analytics - Final Project  
+**University:** Notre Dame - Master of Business Analytics  
 **Date:** December 2025
 
-## Project Overview
+## 📊 Project Overview
 
-This project analyzes the relationship between wholesale coffee commodity prices and retail consumer prices using real market data spanning from 1973-2024. The analysis compares price volatility, trends, and correlations between wholesale and retail coffee markets.
+This project analyzes historical coffee pricing trends comparing **wholesale commodity prices** with **retail consumer price movements** from 2010-2024. Using real market data, we examine the relationship between coffee futures markets and consumer pricing to understand market dynamics, volatility patterns, and price transmission mechanisms.
 
 ## Research Question
 
