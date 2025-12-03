@@ -5,13 +5,13 @@
 **University:** Notre Dame - Master of Business Analytics  
 **Date:** December 2025
 
-## 📊 Project Overview
+## Project Overview
 
 This project analyzes historical coffee pricing trends comparing **wholesale commodity prices** with **retail consumer price movements** from 2010-2024. Using real market data, we examine the relationship between coffee futures markets and consumer pricing to understand market dynamics, volatility patterns, and price transmission mechanisms.
 
-## Research Question
+## Research Problem/Question
 
-How do wholesale coffee commodity prices relate to consumer retail prices, and what insights can we derive about market dynamics, price volatility, and pass-through effects?
+I feel as if every time i purchase a coffee from a café that the price seems to go up. Thus, i wanted to determine why, which lead me to answer the question of 'How do wholesale coffee commodity prices relate to consumer retail prices, and what insights can we derive about market dynamics, price volatility, and pass-through effects?'
 
 ## Data Sources
 
