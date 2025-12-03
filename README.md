@@ -159,6 +159,6 @@ The analysis produces several PowerPoint-ready charts:
 
 ---
 
-**Repository:** [GitHub Link to be added]  
-**Contact:** [Your Email]  
+**Repository:** [https://github.com/jrendell16/Coffee-Price-Analysis]  
+**Contact:** [jrendell@nd.edu]  
 **Last Updated:** December 2025
